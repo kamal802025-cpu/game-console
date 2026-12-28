@@ -26,7 +26,7 @@
 #define RG_SCREEN_WIDTH             320
 #define RG_SCREEN_HEIGHT            240
 #define RG_SCREEN_ROTATE            0
-#define RG_SCREEN_ROTATION          5
+#define RG_SCREEN_ROTATION          3
 #define RG_SCREEN_RGB_BGR           0
 #define RG_SCREEN_RESET_DELAY_MS    150
 #define RG_SCREEN_SLEEP_DELAY_MS    120
@@ -43,7 +43,7 @@
     ILI9341_CMD(0x36, 0xA0);              /* MY | MV, RGB */          \
     ILI9341_CMD(0x2A, 0x00, 0x00, 0x01, 0x3F); /* X: 0..319 */       \
     ILI9341_CMD(0x2B, 0x00, 0x00, 0x00, 0xEF); /* Y: 0..239 */       \
-    ILI9341_CMD(0x21);                    /* Inversion on */          \
+    ILI9341_CMD(0x20);                    /* Inversion on */          \
     rg_usleep(10 * 1000);                                             \
     ILI9341_CMD(0x13);                    /* Normal display mode */   \
     rg_usleep(10 * 1000);                                             \
