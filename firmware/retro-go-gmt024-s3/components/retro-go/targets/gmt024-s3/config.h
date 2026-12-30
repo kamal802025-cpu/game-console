@@ -21,7 +21,7 @@
 #define RG_SCREEN_HOST              SPI2_HOST
 #define RG_SCREEN_SPEED             SPI_MASTER_FREQ_40M
 #define RG_DISPLAY_DEFAULT_FILTER   RG_DISPLAY_FILTER_OFF
-#define RG_DISABLE_SNES             1
+#define RG_DISABLE_SNES             0
 #define RG_SCREEN_BACKLIGHT         0
 #define RG_SCREEN_WIDTH             320
 #define RG_SCREEN_HEIGHT            240
